@@ -1,0 +1,213 @@
+<Window x:Class="GymBook.Desktop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="GymBook — Рабочее место менеджера"
+        Height="700" Width="1200"
+        WindowStartupLocation="CenterScreen"
+        Background="#F7F7F7">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Border Grid.Column="0" Background="White" BorderBrush="{StaticResource Border}" BorderThickness="0,0,1,0">
+            <StackPanel Margin="0,20,0,0">
+                <TextBlock Text="GymBook" FontSize="18" FontWeight="Bold" Margin="20,0,0,4"/>
+                <TextBlock Text="Менеджер" FontSize="12" Foreground="{StaticResource TextMuted}" Margin="20,0,0,20"/>
+
+                <RadioButton x:Name="TabUsers" GroupName="Tabs" Content="Пользователи" IsChecked="True"
+                             Style="{DynamicResource SideTabStyle}" Click="Tab_Click" Tag="0"/>
+                <RadioButton x:Name="TabTrainings" GroupName="Tabs" Content="Тренировки"
+                             Style="{DynamicResource SideTabStyle}" Click="Tab_Click" Tag="1"/>
+                <RadioButton x:Name="TabRegistrations" GroupName="Tabs" Content="Записи клиентов"
+                             Style="{DynamicResource SideTabStyle}" Click="Tab_Click" Tag="2"/>
+            </StackPanel>
+        </Border>
+
+        <Grid Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock x:Name="HeaderTitle" Grid.Row="0" Text="Пользователи"
+                       FontSize="24" FontWeight="SemiBold" Margin="30,20,30,16"/>
+
+            <Grid Grid.Row="1" Margin="30,0,30,30">
+                <Grid x:Name="UsersPanel" Visibility="Visible">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="320"/>
+                    </Grid.ColumnDefinitions>
+
+                    <DockPanel Grid.Column="0" Margin="0,0,20,0">
+                        <Button DockPanel.Dock="Top" Style="{StaticResource SecondaryBtn}"
+                                Content="Обновить" Click="LoadUsers_Click"
+                                HorizontalAlignment="Left" Margin="0,0,0,10"/>
+                        <DataGrid x:Name="UsersGrid" SelectionChanged="UsersGrid_SelectionChanged">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="50"/>
+                                <DataGridTextColumn Header="ФИО" Binding="{Binding FullName}" Width="*"/>
+                                <DataGridTextColumn Header="Email" Binding="{Binding Email}" Width="*"/>
+                                <DataGridTextColumn Header="Создан" Binding="{Binding CreatedAt, StringFormat=dd.MM.yyyy}" Width="100"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </DockPanel>
+
+                    <Border Grid.Column="1" Background="White" BorderBrush="{StaticResource Border}" BorderThickness="1" Padding="20">
+                        <StackPanel>
+                            <TextBlock Text="Создать пользователя" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                            <Label Content="ФИО"/>
+                            <TextBox x:Name="NewFullName"/>
+                            <Label Content="Email"/>
+                            <TextBox x:Name="NewEmail"/>
+                            <Label Content="Пароль"/>
+                            <PasswordBox x:Name="NewPassword"/>
+                            <Button Style="{StaticResource PrimaryBtn}" Content="Создать"
+                                    Click="CreateUser_Click" HorizontalAlignment="Stretch" Margin="0,8,0,0"/>
+
+                            <Border Background="{StaticResource Border}" Height="1" Margin="0,20,0,16"/>
+
+                            <TextBlock Text="Редактировать выбранного" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                            <Label Content="Новое ФИО"/>
+                            <TextBox x:Name="EditFullName"/>
+                            <Label Content="Новый email"/>
+                            <TextBox x:Name="EditEmail"/>
+                            <Label Content="Новый пароль (или оставить пустым)"/>
+                            <PasswordBox x:Name="EditPassword"/>
+                            <Button Style="{StaticResource PrimaryBtn}" Content="Сохранить"
+                                    Click="UpdateUser_Click" HorizontalAlignment="Stretch" Margin="0,8,0,8"/>
+                            <Button Style="{StaticResource DangerBtn}" Content="Удалить пользователя"
+                                    Click="DeleteUser_Click" HorizontalAlignment="Stretch"/>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+
+                <Grid x:Name="TrainingsPanel" Visibility="Collapsed">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="320"/>
+                    </Grid.ColumnDefinitions>
+
+                    <DockPanel Grid.Column="0" Margin="0,0,20,0">
+                        <Button DockPanel.Dock="Top" Style="{StaticResource SecondaryBtn}"
+                                Content="Обновить" Click="LoadTrainings_Click"
+                                HorizontalAlignment="Left" Margin="0,0,0,10"/>
+                        <DataGrid x:Name="TrainingsGrid" SelectionChanged="TrainingsGrid_SelectionChanged">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="50"/>
+                                <DataGridTextColumn Header="Название" Binding="{Binding TrainingName}" Width="*"/>
+                                <DataGridTextColumn Header="Тренер" Binding="{Binding TrainerName}" Width="*"/>
+                                <DataGridTextColumn Header="Когда" Binding="{Binding StartsAt, StringFormat=dd.MM.yyyy HH:mm}" Width="160"/>
+                                <DataGridTextColumn Header="Записано" Binding="{Binding RegisteredCount}" Width="90"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </DockPanel>
+
+                    <Border Grid.Column="1" Background="White" BorderBrush="{StaticResource Border}" BorderThickness="1" Padding="20">
+                        <StackPanel>
+                            <TextBlock Text="Создать тренировку" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                            <Label Content="Название"/>
+                            <TextBox x:Name="NewTrainingName"/>
+                            <Label Content="Тренер"/>
+                            <TextBox x:Name="NewTrainerName"/>
+                            <Label Content="Дата (дд.мм.гггг)"/>
+                            <TextBox x:Name="NewTrainingDate"/>
+                            <Label Content="Время (чч:мм)"/>
+                            <TextBox x:Name="NewTrainingTime"/>
+                            <Button Style="{StaticResource PrimaryBtn}" Content="Создать"
+                                    Click="CreateTraining_Click" HorizontalAlignment="Stretch" Margin="0,8,0,0"/>
+
+                            <Border Background="{StaticResource Border}" Height="1" Margin="0,20,0,16"/>
+
+                            <TextBlock Text="Редактировать выбранную" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                            <Label Content="Название"/>
+                            <TextBox x:Name="EditTrainingName"/>
+                            <Label Content="Тренер"/>
+                            <TextBox x:Name="EditTrainerName"/>
+                            <Label Content="Дата (дд.мм.гггг)"/>
+                            <TextBox x:Name="EditTrainingDate"/>
+                            <Label Content="Время (чч:мм)"/>
+                            <TextBox x:Name="EditTrainingTime"/>
+                            <Button Style="{StaticResource PrimaryBtn}" Content="Сохранить"
+                                    Click="UpdateTraining_Click" HorizontalAlignment="Stretch" Margin="0,8,0,8"/>
+                            <Button Style="{StaticResource DangerBtn}" Content="Удалить тренировку"
+                                    Click="DeleteTraining_Click" HorizontalAlignment="Stretch"/>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+
+                <Grid x:Name="RegistrationsPanel" Visibility="Collapsed">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="320"/>
+                    </Grid.ColumnDefinitions>
+
+                    <DockPanel Grid.Column="0" Margin="0,0,20,0">
+                        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,10">
+                            <Button Style="{StaticResource SecondaryBtn}" Content="Обновить"
+                                    Click="LoadRegistrations_Click" Margin="0,0,8,0"/>
+                            <Button Style="{StaticResource DangerBtn}" Content="Отменить запись"
+                                    Click="DeleteRegistration_Click"/>
+                        </StackPanel>
+                        <DataGrid x:Name="RegistrationsGrid">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="50"/>
+                                <DataGridTextColumn Header="Клиент" Binding="{Binding UserName}" Width="*"/>
+                                <DataGridTextColumn Header="Email" Binding="{Binding UserEmail}" Width="*"/>
+                                <DataGridTextColumn Header="Тренировка" Binding="{Binding TrainingName}" Width="*"/>
+                                <DataGridTextColumn Header="Тренер" Binding="{Binding TrainerName}" Width="*"/>
+                                <DataGridTextColumn Header="Когда" Binding="{Binding StartsAt, StringFormat=dd.MM.yyyy HH:mm}" Width="160"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </DockPanel>
+
+                    <Border Grid.Column="1" Background="White" BorderBrush="{StaticResource Border}" BorderThickness="1" Padding="20">
+                        <StackPanel>
+                            <TextBlock Text="Записать клиента на тренировку" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                            <Label Content="Клиент"/>
+                            <ComboBox x:Name="RegUserCombo" DisplayMemberPath="FullName" SelectedValuePath="Id"
+                                      Padding="8,6" Margin="0,0,0,8"/>
+                            <Label Content="Тренировка"/>
+                            <ComboBox x:Name="RegTrainingCombo" DisplayMemberPath="Display" SelectedValuePath="Id"
+                                      Padding="8,6" Margin="0,0,0,8"/>
+                            <Button Style="{StaticResource PrimaryBtn}" Content="Записать"
+                                    Click="CreateRegistration_Click" HorizontalAlignment="Stretch" Margin="0,8,0,0"/>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+            </Grid>
+        </Grid>
+    </Grid>
+
+    <Window.Resources>
+        <Style x:Key="SideTabStyle" TargetType="RadioButton">
+            <Setter Property="Padding" Value="20,10"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Foreground" Value="#222"/>
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="HorizontalContentAlignment" Value="Left"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="RadioButton">
+                        <Border x:Name="b" Background="{TemplateBinding Background}" Padding="{TemplateBinding Padding}">
+                            <ContentPresenter VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter TargetName="b" Property="Background" Value="#E6F0FF"/>
+                                <Setter Property="Foreground" Value="{StaticResource Accent}"/>
+                                <Setter Property="FontWeight" Value="SemiBold"/>
+                            </Trigger>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="b" Property="Background" Value="#F5F5F5"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+</Window>

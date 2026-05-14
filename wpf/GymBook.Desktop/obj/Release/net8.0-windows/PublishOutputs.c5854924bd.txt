@@ -1,0 +1,5 @@
+C:\Users\ADMIN\Desktop\GymBook.Desktop.exe
+C:\Users\ADMIN\Desktop\GymBook.Desktop.dll
+C:\Users\ADMIN\Desktop\GymBook.Desktop.deps.json
+C:\Users\ADMIN\Desktop\GymBook.Desktop.runtimeconfig.json
+C:\Users\ADMIN\Desktop\GymBook.Desktop.pdb

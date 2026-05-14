@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\Desktop\\\u041E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-1111-2222-3333-444455556666}|GymBook.Api\\GymBook.Api.csproj|c:\\users\\admin\\desktop\\\u043E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\gymbook.api\\controllers\\trainingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-1111-2222-3333-444455556666}|GymBook.Api\\GymBook.Api.csproj|solutionrelative:gymbook.api\\controllers\\trainingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-1111-2222-3333-444455556666}|GymBook.Api\\GymBook.Api.csproj|c:\\users\\admin\\desktop\\\u043E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\gymbook.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-1111-2222-3333-444455556666}|GymBook.Api\\GymBook.Api.csproj|solutionrelative:gymbook.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-1111-2222-3333-444455556666}|GymBook.Api\\GymBook.Api.csproj|c:\\users\\admin\\desktop\\\u043E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\gymbook.api\\controllers\\registrationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-1111-2222-3333-444455556666}|GymBook.Api\\GymBook.Api.csproj|solutionrelative:gymbook.api\\controllers\\registrationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-1111-2222-3333-444455556666}|GymBook.Api\\GymBook.Api.csproj|c:\\users\\admin\\desktop\\\u043E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\gymbook.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-1111-2222-3333-444455556666}|GymBook.Api\\GymBook.Api.csproj|solutionrelative:gymbook.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-1111-2222-3333-444455556666}|GymBook.Api\\GymBook.Api.csproj|c:\\users\\admin\\desktop\\\u043E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\gymbook.api\\models\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-1111-2222-3333-444455556666}|GymBook.Api\\GymBook.Api.csproj|solutionrelative:gymbook.api\\models\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-1111-2222-3333-444455556666}|GymBook.Api\\GymBook.Api.csproj|c:\\users\\admin\\desktop\\\u043E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\gymbook.api\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-1111-2222-3333-444455556666}|GymBook.Api\\GymBook.Api.csproj|solutionrelative:gymbook.api\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-1111-2222-3333-444455556666}|GymBook.Api\\GymBook.Api.csproj|c:\\users\\admin\\desktop\\\u043E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\gymbook.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-1111-2222-3333-444455556666}|GymBook.Api\\GymBook.Api.csproj|solutionrelative:gymbook.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-1111-2222-3333-444455556666}|GymBook.Api\\GymBook.Api.csproj|c:\\users\\admin\\desktop\\\u043E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\gymbook.api\\gymbook.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-1111-2222-3333-444455556666}|GymBook.Api\\GymBook.Api.csproj|solutionrelative:gymbook.api\\gymbook.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-1111-2222-3333-444455556666}|GymBook.Api\\GymBook.Api.csproj|c:\\users\\admin\\desktop\\\u043E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\gymbook.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-1111-2222-3333-444455556666}|GymBook.Api\\GymBook.Api.csproj|solutionrelative:gymbook.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\\u041E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\GymBook.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "GymBook.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\\u041E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\GymBook.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "GymBook.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAIwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:43:31.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegistrationsController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\\u041E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\GymBook.Api\\Controllers\\RegistrationsController.cs",
+              "RelativeDocumentMoniker": "GymBook.Api\\Controllers\\RegistrationsController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\\u041E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\GymBook.Api\\Controllers\\RegistrationsController.cs",
+              "RelativeToolTip": "GymBook.Api\\Controllers\\RegistrationsController.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAgwGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:43:18.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TrainingsController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\\u041E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\GymBook.Api\\Controllers\\TrainingsController.cs",
+              "RelativeDocumentMoniker": "GymBook.Api\\Controllers\\TrainingsController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\\u041E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\GymBook.Api\\Controllers\\TrainingsController.cs",
+              "RelativeToolTip": "GymBook.Api\\Controllers\\TrainingsController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwBQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:43:03.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\\u041E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\GymBook.Api\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "GymBook.Api\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\\u041E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\GymBook.Api\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "GymBook.Api\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAgwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:42:41.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dtos.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\\u041E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\GymBook.Api\\Models\\Dtos.cs",
+              "RelativeDocumentMoniker": "GymBook.Api\\Models\\Dtos.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\\u041E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\GymBook.Api\\Models\\Dtos.cs",
+              "RelativeToolTip": "GymBook.Api\\Models\\Dtos.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAywAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:42:32.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\\u041E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\GymBook.Api\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "GymBook.Api\\Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\\u041E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\GymBook.Api\\Services\\JwtService.cs",
+              "RelativeToolTip": "GymBook.Api\\Services\\JwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:40:27.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\\u041E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\GymBook.Api\\Program.cs",
+              "RelativeDocumentMoniker": "GymBook.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\\u041E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\GymBook.Api\\Program.cs",
+              "RelativeToolTip": "GymBook.Api\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T08:08:01.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\\u041E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\GymBook.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "GymBook.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\\u041E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\GymBook.Api\\appsettings.json",
+              "RelativeToolTip": "GymBook.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-13T07:55:38.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GymBook.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\\u041E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\GymBook.Api\\GymBook.Api.csproj",
+              "RelativeDocumentMoniker": "GymBook.Api\\GymBook.Api.csproj",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\\u041E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\api\\GymBook.Api\\GymBook.Api.csproj",
+              "RelativeToolTip": "GymBook.Api\\GymBook.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-12T13:18:03.674Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

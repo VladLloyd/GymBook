@@ -1,0 +1,53 @@
+# ER-диаграмма GymBook
+
+Три таблицы, связанные через внешние ключи с правилом ON DELETE CASCADE.
+
+```
+┌──────────────────────────┐
+│         users            │
+├──────────────────────────┤
+│ PK  id              BIGSERIAL          │
+│     email           VARCHAR(255) UNIQUE│
+│     password_hash   TEXT               │
+│     full_name       VARCHAR(200)       │
+│     created_at      TIMESTAMP          │
+└────────────┬─────────────┘
+             │ 1
+             │
+             │ M
+┌────────────▼─────────────────────────────────┐
+│         registrations                        │
+├──────────────────────────────────────────────┤
+│ PK  id              BIGSERIAL                │
+│ FK  user_id         BIGINT → users(id)       │  ON DELETE CASCADE
+│ FK  training_id     BIGINT → trainings(id)   │  ON DELETE CASCADE
+│     created_at      TIMESTAMP                │
+│ UNIQUE(user_id, training_id)                 │
+└────────────▲─────────────────────────────────┘
+             │ M
+             │
+             │ 1
+┌────────────┴─────────────┐
+│       trainings          │
+├──────────────────────────┤
+│ PK  id              BIGSERIAL          │
+│     training_name   VARCHAR(200)       │
+│     trainer_name    VARCHAR(200)       │
+│     starts_at       TIMESTAMP          │
+│     created_at      TIMESTAMP          │
+└──────────────────────────┘
+```
+
+## Описание связей
+
+- **users → registrations** (1:M) — один пользователь может быть записан на много тренировок
+- **trainings → registrations** (1:M) — на одну тренировку могут быть записаны много пользователей
+- Связь many-to-many между users и trainings реализована через таблицу registrations
+
+## Каскадное удаление
+
+При **удалении пользователя** — автоматически удаляются все его записи (registrations).
+
+При **удалении тренировки** — автоматически удаляются все записи на эту тренировку.
+
+Это гарантирует целостность данных — в БД не остаётся "осиротевших" записей.
